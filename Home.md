@@ -1,3 +1,3 @@
-Welcome to the Certificate-Authority wiki!
+Welcome to the Certificate Authority wiki guide!
 
-Documentation:
+## Documentation:
