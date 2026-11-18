@@ -14,6 +14,16 @@ After Domain Creation
 # Installing Active Directory
 
 
+<img width="1022" height="124" alt="image" src="https://github.com/user-attachments/assets/0d009fb6-3acc-4d8f-8e85-40345144d89d" />
+
+<img width="606" height="286" alt="image" src="https://github.com/user-attachments/assets/e2c3e7e1-4360-4c6a-a07c-7c9e2c5eaac7" />
+
+<img width="594" height="232" alt="image" src="https://github.com/user-attachments/assets/4c460c5d-2971-4eb3-99d1-08665e6f3f7e" />
+
+
+<img width="457" height="239" alt="image" src="https://github.com/user-attachments/assets/8284a086-ec5d-466b-a2e8-d1270f3877ec" />
+
+<img width="983" height="515" alt="image" src="https://github.com/user-attachments/assets/a1012f7d-81fe-4559-b3c4-7bf81676b8d0" />
 
 
 ---
