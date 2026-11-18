@@ -28,6 +28,10 @@ After Domain Creation
 
 <img width="334" height="298" alt="image" src="https://github.com/user-attachments/assets/706379b3-29fc-4711-b66a-fe7655cf6569" />
 
+
+
+<img width="661" height="288" alt="image" src="https://github.com/user-attachments/assets/da439e1c-da64-4cb5-9880-1d021ab7f8a5" />
+
 ---
 # DNS
 
