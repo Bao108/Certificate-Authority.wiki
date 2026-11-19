@@ -31,7 +31,9 @@ After Domain Creation
 
 
 <img width="661" height="288" alt="image" src="https://github.com/user-attachments/assets/da439e1c-da64-4cb5-9880-1d021ab7f8a5" />
+
 ---
+
 # User creation & Groups
 
 <img width="889" height="458" alt="image" src="https://github.com/user-attachments/assets/b83689da-9aa1-47a8-a1d1-27b680ed5fb2" />
