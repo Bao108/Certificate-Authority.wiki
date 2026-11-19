@@ -86,6 +86,12 @@ Installation:
 
 Sites → Default Web Site → Bindings → Add. Choose type https, port 443, and the certificate made.
 
+---
+
+### Testing certsrv web
+
+<img width="1159" height="342" alt="image" src="https://github.com/user-attachments/assets/f3d7e9ea-161a-4860-8bb3-098f615d4821" />
+
 
 ---
 # ...
