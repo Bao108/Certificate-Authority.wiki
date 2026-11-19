@@ -41,8 +41,10 @@ After Domain Creation
 <img width="786" height="329" alt="image" src="https://github.com/user-attachments/assets/cb71b76e-562f-4d99-b17c-2e0bd988fa86" />
 
 ---
+
 # DNS
 
+### PTR (Forward & Reverse lookup Zones)
 
 
 
