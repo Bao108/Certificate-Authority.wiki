@@ -66,6 +66,8 @@ After Domain Creation
 # Certificate Authority
 
 Installation:
+
+
 <img width="542" height="286" alt="image" src="https://github.com/user-attachments/assets/9af11dd2-ad8d-4c6d-94ee-f650623184ca" />
 ---
 
@@ -76,8 +78,12 @@ Installation:
 <img width="602" height="363" alt="image" src="https://github.com/user-attachments/assets/52db1cd5-72c8-4269-bf5a-79a56af6f4fb" />
 
 
+---
 
 
+<img width="855" height="515" alt="image" src="https://github.com/user-attachments/assets/bc77567f-137d-419d-9384-d8563413789a" />
+
+Sites → Default Web Site → Bindings → Add. Choose type https, port 443, and the certificate made.
 
 
 ---
