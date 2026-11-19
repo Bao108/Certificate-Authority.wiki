@@ -21,6 +21,12 @@
 
 ### Domain Joining
 
+installation:
+<img width="629" height="20" alt="image" src="https://github.com/user-attachments/assets/bbc6a4f7-0112-4dea-9593-0bfe5e73158e" />
+
+Joining AD
+<img width="515" height="15" alt="image" src="https://github.com/user-attachments/assets/60432fdb-7792-41d1-9ef8-37c8a71edf9e" />
+
 
 
 
