@@ -45,4 +45,5 @@ Realm list
 ### Firewall & Apache
 
 
-<img width="363" height="39" alt="image" src="https://github.com/user-attachments/assets/9fc0c830-16c6-472c-a551-38e938da3be9" />
+<img width="952" height="352" alt="image" src="https://github.com/user-attachments/assets/8d4b348d-41ef-439e-b2f3-f5c5bf565756" />
+
