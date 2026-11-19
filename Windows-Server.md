@@ -1,5 +1,5 @@
 # Network Configs
-----
+
 <img width="545" height="533" alt="image" src="https://github.com/user-attachments/assets/2ffc9d6d-bcab-42a2-9cd6-62bc97060f95" />
 
 ---
@@ -7,6 +7,9 @@
 ```text
 After Domain Creation
 ```
+
+<img width="359" height="326" alt="image" src="https://github.com/user-attachments/assets/3d015573-80ee-4ba9-b7ba-b67e4419624f" />
+
 
 ...
 
