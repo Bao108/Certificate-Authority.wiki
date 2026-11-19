@@ -47,6 +47,17 @@ After Domain Creation
 ### PTR (Forward & Reverse lookup Zones)
 
 
+### Forward
+
+
+### Reverse
+<img width="576" height="372" alt="image" src="https://github.com/user-attachments/assets/c5022b21-74c2-4c39-a87b-e0f491c829de" />
+
+### adding PTR Reverse
+<img width="308" height="202" alt="image" src="https://github.com/user-attachments/assets/28c94f77-65f6-4021-a6e3-0d82497139a5" />
+
+
+
 
 ---
 # Certificate Authority
