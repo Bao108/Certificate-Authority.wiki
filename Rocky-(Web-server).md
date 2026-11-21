@@ -52,3 +52,5 @@ Realm list
 <img width="1146" height="16" alt="image" src="https://github.com/user-attachments/assets/3998cc36-81c8-4137-8075-3652ac51b40b" />
 
 <img width="436" height="17" alt="image" src="https://github.com/user-attachments/assets/468a199c-296f-4a86-8f22-88a26dbf904b" />
+
+<img width="918" height="68" alt="image" src="https://github.com/user-attachments/assets/8af62c81-daf3-411f-8c67-b5a282d73c39" />
