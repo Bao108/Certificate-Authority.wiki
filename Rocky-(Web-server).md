@@ -47,6 +47,13 @@ Realm list
 
 <img width="952" height="352" alt="image" src="https://github.com/user-attachments/assets/8d4b348d-41ef-439e-b2f3-f5c5bf565756" />
 
+<img width="799" height="33" alt="image" src="https://github.com/user-attachments/assets/55817bfb-4de7-49cb-834d-2f74237c4e66" />
+
+<img width="436" height="33" alt="image" src="https://github.com/user-attachments/assets/23165df4-919d-4d5c-bde6-5c1052dcd246" />
+
+
+---
+
 # Installing php and openssl
 
 <img width="1146" height="16" alt="image" src="https://github.com/user-attachments/assets/3998cc36-81c8-4137-8075-3652ac51b40b" />
