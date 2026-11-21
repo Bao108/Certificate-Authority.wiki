@@ -94,4 +94,10 @@ Sites → Default Web Site → Bindings → Add. Choose type https, port 443, an
 
 
 ---
-# ...
+
+### certsrv
+
+<img width="673" height="290" alt="image" src="https://github.com/user-attachments/assets/deb50062-bfca-4f2d-8a6c-6e92f3311c5c" />
+
+
+
