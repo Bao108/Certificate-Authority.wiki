@@ -61,3 +61,11 @@ Realm list
 <img width="436" height="17" alt="image" src="https://github.com/user-attachments/assets/468a199c-296f-4a86-8f22-88a26dbf904b" />
 
 <img width="918" height="68" alt="image" src="https://github.com/user-attachments/assets/8af62c81-daf3-411f-8c67-b5a282d73c39" />
+
+
+---
+
+# CSR creation
+
+<img width="378" height="17" alt="image" src="https://github.com/user-attachments/assets/5032e5db-ad25-4206-9c81-a6c77b6cffa0" />
+
