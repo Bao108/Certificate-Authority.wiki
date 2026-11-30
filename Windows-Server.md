@@ -102,4 +102,15 @@ Sites → Default Web Site → Bindings → Add. Choose type https, port 443, an
 <img width="673" height="290" alt="image" src="https://github.com/user-attachments/assets/deb50062-bfca-4f2d-8a6c-6e92f3311c5c" />
 
 
+### Accepting CSR
 
+
+<img width="807" height="292" alt="image" src="https://github.com/user-attachments/assets/6f413bb7-7998-4fd5-9fae-f66920868890" />
+
+
+```text
+Request a certificate.
+advanced certificate request.
+Paste the CSR into the Saved Request box.
+In Certificate Template, choose Web Server.
+```
