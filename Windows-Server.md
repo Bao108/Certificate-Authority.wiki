@@ -117,12 +117,16 @@ In Certificate Template, choose Web Server.
 
 <img width="651" height="128" alt="image" src="https://github.com/user-attachments/assets/83453715-caed-4e26-b5f0-3347da872d53" />
 
+<img width="560" height="67" alt="image" src="https://github.com/user-attachments/assets/7e4a5ca0-9d46-45ec-b6c6-54734600c091" />
+
+
 ```text
 Copying cert from rocky linux using secure copy (scp)
 
 stynax:
 
 cd $Home\Desktop
-scp web1-ea@192.168.1.109:/home/web1-ea/grav-cert
+scp web1-ea@192.168.1.109:/home/web1-ea/grav-cert/grav.csr
+
 
 ```
