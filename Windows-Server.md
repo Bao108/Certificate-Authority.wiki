@@ -128,5 +128,7 @@ stynax:
 cd $Home\Desktop
 scp web1-ea@192.168.1.109:/home/web1-ea/grav-cert/grav.csr
 
-
 ```
+
+<img width="733" height="53" alt="image" src="https://github.com/user-attachments/assets/cfaf1849-286d-4c85-9f45-067782c7b4aa" />
+
