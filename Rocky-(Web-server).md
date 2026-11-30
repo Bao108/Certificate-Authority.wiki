@@ -73,5 +73,6 @@ Realm list
 Create a grav.cnf file
 ```
 
-<img width="742" height="241" alt="image" src="https://github.com/user-attachments/assets/ddbf9f82-a84f-4696-9d9e-27fae8fb507d" />
+<img width="446" height="228" alt="image" src="https://github.com/user-attachments/assets/41a37f52-e239-4b3e-85ec-1256a3ea9ea2" />
+
 
