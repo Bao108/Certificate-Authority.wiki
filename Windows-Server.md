@@ -141,3 +141,6 @@ Find the csr in this pc from ea user paste cert key and select Base 64 encoded t
 
 ---
 
+### Download CA, cert chain or CRL
+
+<img width="964" height="253" alt="image" src="https://github.com/user-attachments/assets/4e0818ac-280b-4a62-b030-89948afe878c" />
