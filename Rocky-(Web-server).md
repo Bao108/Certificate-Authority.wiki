@@ -75,4 +75,5 @@ Create a grav.cnf file
 
 <img width="446" height="228" alt="image" src="https://github.com/user-attachments/assets/41a37f52-e239-4b3e-85ec-1256a3ea9ea2" />
 
+<img width="999" height="76" alt="image" src="https://github.com/user-attachments/assets/b782b81b-c4d9-4ae8-92e1-a459b6600d9a" />
 
