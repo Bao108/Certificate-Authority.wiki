@@ -134,7 +134,10 @@ scp web1-ea@192.168.1.109:/home/web1-ea/grav-cert/grav.csr
 
 
 ```text
-Find the csr in this pc from ea user paste cert key and select Base 64 encoded
+Find the csr in this pc from ea user paste cert key and select Base 64 encoded then DOWNLOAD
 ```
 
 <img width="388" height="116" alt="image" src="https://github.com/user-attachments/assets/fc1f4e6b-2e0a-4e5d-9516-82e528563017" />
+
+---
+
