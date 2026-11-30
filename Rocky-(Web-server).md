@@ -69,3 +69,8 @@ Realm list
 
 <img width="378" height="17" alt="image" src="https://github.com/user-attachments/assets/5032e5db-ad25-4206-9c81-a6c77b6cffa0" />
 
+```text
+Create a grav.cnf file
+```
+
+<img width="696" height="197" alt="image" src="https://github.com/user-attachments/assets/ceaeb20e-07d3-46c1-a2ad-0f04bd5e58d0" />
