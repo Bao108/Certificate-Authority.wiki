@@ -81,3 +81,16 @@ Create a grav.cnf file
 
 
 <img width="498" height="224" alt="image" src="https://github.com/user-attachments/assets/e0fbc200-d698-4129-b35e-f587d0aed13f" />
+---
+
+### SSH service
+
+enable sshd
+
+```text
+sudo systemctl enable --now sshd
+```
+
+note. The reason for this to allow the Windows server to remotely access the cert request.
+
+---
