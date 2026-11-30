@@ -114,3 +114,15 @@ advanced certificate request.
 Paste the CSR into the Saved Request box.
 In Certificate Template, choose Web Server.
 ```
+
+<img width="651" height="128" alt="image" src="https://github.com/user-attachments/assets/83453715-caed-4e26-b5f0-3347da872d53" />
+
+```text
+Copying cert from rocky linux using secure copy (scp)
+
+stynax:
+
+cd $Home\Desktop
+scp web1-ea@192.168.1.109:/home/web1-ea/grav-cert
+
+```
