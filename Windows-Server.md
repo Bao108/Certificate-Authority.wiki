@@ -51,6 +51,8 @@ After Domain Creation
 
 
 ### Forward
+<img width="667" height="300" alt="image" src="https://github.com/user-attachments/assets/4a84e1f4-9fc2-4463-b849-38282792af3a" />
+
 
 
 ### Reverse
