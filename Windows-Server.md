@@ -152,3 +152,6 @@ Find the csr in this pc from ea user paste cert key and select Base 64 encoded t
 ### Send Rocky the certnew files
 
 <img width="727" height="47" alt="image" src="https://github.com/user-attachments/assets/75bbaf87-b38e-4bc2-bc0e-ffe9a0afbc6a" />
+
+
+<img width="733" height="175" alt="image" src="https://github.com/user-attachments/assets/b8141728-c4e5-4ba6-9101-a3211475a876" />
