@@ -94,3 +94,16 @@ sudo systemctl enable --now sshd
 note. The reason for this to allow the Windows server to remotely access the cert request.
 
 ---
+
+### Installing cert files
+
+<img width="591" height="180" alt="image" src="https://github.com/user-attachments/assets/7c847d8c-f9c5-4ce4-bb2a-3998fa666fa3" />
+
+```
+Comparing md5 hash to ensure no changes
+```
+<img width="504" height="140" alt="image" src="https://github.com/user-attachments/assets/6ad1f981-92ae-4fa3-9e26-d9472b7d5fae" />
+
+---
+
+### Installing Grav
