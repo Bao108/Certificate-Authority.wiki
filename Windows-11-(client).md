@@ -18,3 +18,10 @@
 
 ---
 
+### Test blocked users
+
+```powershell
+gpupdate /force
+```
+
+update the gpo polices 
