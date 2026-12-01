@@ -112,3 +112,6 @@ Comparing md5 hash to ensure no changes
 Doing this in Powershell from Winsrv to Rocky (SCP)
 ```
 
+<img width="626" height="151" alt="image" src="https://github.com/user-attachments/assets/1cf554e6-cde8-496c-83d7-3b70a0b00b28" />
+
+<img width="733" height="46" alt="image" src="https://github.com/user-attachments/assets/961b3cd7-8a81-486b-9b26-989886600abf" />
