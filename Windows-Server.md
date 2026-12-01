@@ -167,3 +167,51 @@ Find the csr in this pc from ea user paste cert key and select Base 64 encoded t
 ### Testpage
 
 <img width="742" height="434" alt="image" src="https://github.com/user-attachments/assets/af6975ac-1441-42a8-a0d5-f79e823f666f" />
+
+----
+
+### Microsoft Business
+
+<img width="717" height="358" alt="image" src="https://github.com/user-attachments/assets/b723e150-52fc-4539-84c9-aada6e68cf3b" />
+
+```text
+Download the key so it can be added to the administrative template 
+
+extract the file in desktop direectory
+
+```
+
+### Registry Editor  & GPO
+
+<img width="514" height="253" alt="image" src="https://github.com/user-attachments/assets/f1cb64d9-98ab-49b1-a952-2b42baa68891" />
+
+<img width="309" height="351" alt="image" src="https://github.com/user-attachments/assets/26163b28-c098-4f8b-996e-ed0b50212070" />
+
+### Scope
+
+<img width="723" height="341" alt="image" src="https://github.com/user-attachments/assets/393cc88f-f5e8-45d2-8288-c48622304b23" />
+
+
+### Delegation
+
+<img width="558" height="333" alt="image" src="https://github.com/user-attachments/assets/02c62f4e-4422-46d7-aaa1-133022988005" />
+
+```text
+Only given R permissions 
+```
+
+
+
+
+---
+
+### GPO 
+
+```text
+Block James and kat in the Grav-Block group
+```
+<img width="695" height="440" alt="image" src="https://github.com/user-attachments/assets/d80fdf9f-9840-4ba8-9d77-a3063da80c46" />
+
+---
+
+
