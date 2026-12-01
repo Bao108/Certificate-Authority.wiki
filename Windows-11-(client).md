@@ -28,6 +28,6 @@ update the gpo polices
 
 <img width="709" height="377" alt="image" src="https://github.com/user-attachments/assets/a2278f64-c147-4896-a3d9-7bc4a9096703" />
 
-```
+```text
 Successfully blocked
 ```
