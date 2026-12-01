@@ -129,3 +129,8 @@ sudo chown -R apache:apache /var/www/grav | sudo semanage fcontext -a -t | httpd
 ```bash
 /etc/httpd/conf.d/grav.conf
 ```
+
+```bash
+sudo chmod 640 /etc/httpd/conf.d/grav.conf
+sudo systemctl restart httpd
+```
