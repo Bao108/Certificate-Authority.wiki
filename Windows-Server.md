@@ -200,6 +200,9 @@ extract the file in desktop direectory
 Only given R permissions 
 ```
 
+### Link GPO to domain (ea.local)
+
+<img width="715" height="359" alt="image" src="https://github.com/user-attachments/assets/511f809e-60d6-443f-baa7-29b5cef6c985" />
 
 
 
@@ -213,5 +216,6 @@ Block James and kat in the Grav-Block group
 <img width="695" height="440" alt="image" src="https://github.com/user-attachments/assets/d80fdf9f-9840-4ba8-9d77-a3063da80c46" />
 
 ---
+
 
 
