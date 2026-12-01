@@ -108,4 +108,5 @@ Comparing md5 hash to ensure no changes
 
 ### Installing Grav
 
-<img width="676" height="200" alt="image" src="https://github.com/user-attachments/assets/664c3212-c4c8-4d7c-9d64-50f03b5d41e8" />
+<img width="734" height="210" alt="image" src="https://github.com/user-attachments/assets/4082fc00-b50f-4f43-925b-f0d121a527a7" />
+
