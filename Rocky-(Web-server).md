@@ -123,3 +123,9 @@ sudo unzip grav-admin.zip -d /var/www/ | sudo mv /var/www/grav-admin /var/www/gr
 ```bash
 sudo chown -R apache:apache /var/www/grav | sudo semanage fcontext -a -t | httpd_sys_rw_content_t "/var/www/grav(/.*)?" | sudo restorecon -Rv /var/www/grav
 ```
+
+<img width="445" height="184" alt="image" src="https://github.com/user-attachments/assets/28f9764c-f337-4355-9f1e-6f26bdebb264" />
+
+```bash
+/etc/httpd/conf.d/grav.conf
+```
