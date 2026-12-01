@@ -134,3 +134,9 @@ sudo chown -R apache:apache /var/www/grav | sudo semanage fcontext -a -t | httpd
 sudo chmod 640 /etc/httpd/conf.d/grav.conf
 sudo systemctl restart httpd
 ```
+
+---
+
+### disable webtestpage
+
+<img width="969" height="57" alt="image" src="https://github.com/user-attachments/assets/d4376452-702e-43c6-b034-3e894b6d73c1" />
