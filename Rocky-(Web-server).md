@@ -119,3 +119,7 @@ Doing this in Powershell from Winsrv to Rocky (SCP)
 ```bash
 sudo unzip grav-admin.zip -d /var/www/ | sudo mv /var/www/grav-admin /var/www/grav
 ```
+
+```bash
+sudo chown -R apache:apache /var/www/grav | sudo semanage fcontext -a -t | httpd_sys_rw_content_t "/var/www/grav(/.*)?" | sudo restorecon -Rv /var/www/grav
+```
