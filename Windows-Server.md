@@ -157,3 +157,7 @@ Find the csr in this pc from ea user paste cert key and select Base 64 encoded t
 <img width="733" height="175" alt="image" src="https://github.com/user-attachments/assets/b8141728-c4e5-4ba6-9101-a3211475a876" />
 
 <img width="722" height="40" alt="image" src="https://github.com/user-attachments/assets/38429405-801f-492c-b1db-d16fd0aad57e" />
+
+---
+
+### Install Grav (Don't unzip and select admin plug2)
